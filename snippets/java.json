@@ -1,0 +1,28 @@
+{
+  "Spring RestController": {
+    "prefix": "rctrl",
+    "body": [
+      "@RestController",
+      "@RequestMapping(\"$1\")",
+      "@Tag(name = \"$2\")",
+      "public class $TM_FILENAME_BASE {",
+      "",
+      "\t@GetMapping()",
+      "\t@Operation(summary = \"\")",
+      "\tpublic ResponseEntity<Void> endpoint() {",
+      "\t\treturn ResponseEntity.ok().build();$0",
+      "\t}",
+      "}"
+    ]
+  },
+  "Spring Endpoint Mapping": {
+    "prefix": "rmap",
+    "body": [
+      "@GetMapping(\"$1\")",
+      "@Operation(summary = \"\")",
+      "public ResponseEntity<Void> endpoint() {",
+      "\treturn ResponseEntity.ok().build();$0",
+      "}"
+    ]
+  }
+}
