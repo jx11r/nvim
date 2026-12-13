@@ -18,6 +18,7 @@ return {
       bigfile = { enabled = true },
       scroll = { enabled = true },
       terminal = { enabled = true },
+      picker = { enabled = true },
       styles = {
         terminal = {
           wo = { winbar = "" },
