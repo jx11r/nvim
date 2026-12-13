@@ -13,7 +13,7 @@ M.setup = function(bufnr)
   map("n", "gd", vim.lsp.buf.definition, "Goto definition")
   map("n", "gD", vim.lsp.buf.declaration, "Goto declaration")
   map("n", "gi", function()
-    require("snacks").picker.lsp_implementations()
+    Snacks.picker.lsp_implementations()
   end, "Goto implementation")
 
   -- actions
