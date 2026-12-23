@@ -217,4 +217,18 @@ return {
     event = { "BufReadPre", "BufNewFile" },
     opts = {},
   },
+
+  {
+    "esmuellert/codediff.nvim",
+    cmd = "CodeDiff",
+    opts = {},
+  },
+
+  {
+    "georgeguimaraes/review.nvim",
+    version = "*",
+    dependencies = { "MunifTanjim/nui.nvim" },
+    event = "VeryLazy",
+    opts = {},
+  },
 }

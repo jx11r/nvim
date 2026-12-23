@@ -35,7 +35,8 @@ map("n", "<leader>fb", "<cmd>Telescope buffers<cr>", { desc = "Buffers" })
 map("n", "<leader>fh", "<cmd>Telescope help_tags<cr>", { desc = "Help tags" })
 
 -- git
-map("n", "<leader>tb", "<cmd>Gitsigns toggle_current_line_blame<cr>", { desc = "Toggle line blame" })
+map("n", "<leader>gb", "<cmd>Gitsigns toggle_current_line_blame<cr>", { desc = "Toggle line blame" })
+map("n", "<leader>gd", "<cmd>CodeDiff<cr>", { desc = "Git diff" })
 
 -- lsp
 map("n", "gD", "<cmd>Trouble lsp_declarations toggle<cr>", { desc = "Goto declarations" })
@@ -50,3 +51,11 @@ map("n", "<leader>cs", "<cmd>AerialToggle!<cr>", { desc = "Symbols" })
 map({ "n", "x" }, "<leader>cf", function()
   require("conform").format({ async = true })
 end, { desc = "Format document" })
+
+-- code review
+map("n", "<leader>rr", "<cmd>Review<cr>", { desc = "Review working tree" })
+map("n", "<leader>rc", "<cmd>Review commits<cr>", { desc = "Review commits" })
+map({ "n", "v" }, "<leader>rn", ":Review note<cr>", { desc = "Review: note here" })
+map("n", "<leader>re", "<cmd>Review edit<cr>", { desc = "Review: edit comment" })
+map("n", "<leader>rd", "<cmd>Review delete<cr>", { desc = "Review: delete comment" })
+map("n", "<leader>rx", "<cmd>Review export<cr>", { desc = "Review: export" })
